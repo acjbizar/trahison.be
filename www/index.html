@@ -20,38 +20,35 @@
     <meta property="og:url" content="https://trahison.be/">
     <title translate="no">La trahison de l’Internet</title>
     <link rel="apple-touch-icon" href="https://trahison.be/apple-touch-icon-precomposed.png">
-    <link rel="author" href="https://alexanderchristiaanjacob.com/" hreflang="en" lang="nl">
+    <link rel="author" href="https://alexanderchristiaanjacob.com/" hreflang="en">
     <link rel="canonical" href="https://trahison.be/">
     <link rel="help" href="https://github.com/acjbizar/trahison.be">
     <link rel="manifest" href="https://trahison.be/manifest.webmanifest">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Dancing+Script">
     <style>
-        *{border:0;margin:0;outline:0;padding:0;text-decoration:none}
+        *{border:0;margin:0;padding:0;text-decoration:none}
         a{color:#000}
+        a:focus{outline:2px solid #000;outline-offset:3px}
+        a:focus:not(:focus-visible){outline:none}
         address{bottom:1.5em;font-style:normal;position:absolute;right:2em}
         body{border-top:.125em solid rgba(0,0,0,.5);text-shadow:1px 0 1px rgba(0,0,0,.5)}
         h1{font-size:3em;margin:1em 0;position:absolute;text-align:center;top:50%;width:100%}
-        head,link,meta,script,style,title{display:none}
         html{background:url(bg.png) #f6e4b6;color:rgba(0,0,0,.75);font:normal 100%/1.5 'Dancing Script','Lucida Handwriting',cursive}
         :root{text-rendering:optimizelegibility}
         ::selection{background:red;color:#000}
+        @media(max-width:36em),(max-height:28em){
+            body{box-sizing:border-box;display:flex;flex-direction:column;min-height:100vh}
+            h1{box-sizing:border-box;font-size:clamp(2em,8vw,3em);margin:auto 0;padding:1em .5em;position:static;width:100%}
+            address{align-self:flex-end;margin:0 2em 1.5em;position:static}
+        }
     </style>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-6227584-61"></script>
-    <script>
-        "use strict";
-
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'UA-6227584-61');
-
-    </script>
     <script type="application/ld+json">
         {
-            "@context": "http://schema.org",
-            "@type": "Product",
-            "additionalType": "VisualArtwork",
+            "@context": "https://schema.org",
+            "@type": [
+                "VisualArtwork",
+                "Product"
+            ],
             "name": "La trahison de l’Internet",
             "image": "https://netplasticism.com/images/screenshot-1024x768-15.jpg",
             "description": "Website + domain name, 2011. Homage to René Magritte.",
@@ -61,21 +58,25 @@
                     "@type": "Person",
                     "name": "Alexander Christiaan Jacob",
                     "url": "https://alexanderchristiaanjacob.com/",
-                    "sameAs": "https://twitter.com/acj"}
+                    "sameAs": "https://twitter.com/acj"
+                }
             ],
             "offers": [
                 {
                     "@type": "Offer",
                     "availability": "https://schema.org/InStock",
                     "price": "1024",
-                    "priceCurrency": "USD"
+                    "priceCurrency": "USD",
+                    "url": "https://mimesia.gallery/artworks/6"
                 }
             ],
             "artform": "Website",
             "artMedium": "Digital",
             "accessModeSufficient": "visual",
             "interactivityType": "expositive",
-            "isBasedOn": "https://en.wikipedia.org/wiki/The_Treachery_of_Images"
+            "isBasedOn": "https://en.wikipedia.org/wiki/The_Treachery_of_Images",
+            "dateCreated": "2011",
+            "inLanguage": "fr"
         }
     </script>
 </head>
